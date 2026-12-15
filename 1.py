@@ -10,7 +10,7 @@ def get_system_info():
     system_info = {
         "student_name": "Кузнецов Евгений Юрьевич",
         "academic_group": "ВТАсбз-21",
-        "github_link": "https://github.com/ivanov_ivan"
+        "github_link": "https://github.com/KuznecovEvgeny777"
     }
     return system_info
 
